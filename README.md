@@ -59,3 +59,7 @@ See the design repo for the full pattern catalog: [`docs/engine-reference/unreal
 - **`(print float)` in lisp**: Auto-resolves to `PrintString` expecting a string, fails with float-to-string compile error. Workaround: drop the print or pre-convert.
 - **`CreateWidget` not addable via function_node**: It's a `K2Node_CreateWidget` macro, not a regular function. ECABridge has no surface for it yet — must add in editor manually.
 - **Always reload from git after a broken `lisp_to_blueprint` rebuild**: `delete_loaded_asset` unloads the asset and orphans the in-memory state. `git checkout` + `scan_paths_synchronous(force_rescan=True)` restores cleanly.
+
+## Support
+
+If you like seeing this kind of thing get built and shared, [donations are always welcome](https://www.alexcoulombepresents.com/support) — they buy hardware, render time, and the freedom to keep giving most of this away.
